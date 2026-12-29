@@ -1,0 +1,35 @@
+name: Something is broken
+description: Tell us what went wrong
+title: "Bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Please do not paste keys, passwords or private code."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      placeholder: "1. Open ...  2. Press ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: project
+    attributes:
+      label: What kind of project was it?
+      options: [Machine learning, Deep learning, RAG, LLM app, Other]
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: "Chrome on Windows"

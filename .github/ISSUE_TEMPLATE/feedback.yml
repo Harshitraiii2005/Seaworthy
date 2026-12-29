@@ -1,0 +1,24 @@
+name: Feedback or an idea
+description: Tell us what would help you
+title: "Feedback: "
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Please do not paste keys, passwords or private code."
+  - type: textarea
+    id: trying
+    attributes:
+      label: What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What was hard, or what is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: good
+    attributes:
+      label: What worked well?
