@@ -99,17 +99,10 @@ Every step has the exact command for Mac, Linux or Windows, says what you should
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["You share<br/>repo, folder or notebook"] --> B["Read<br/>your code"]
-    B --> C["Build<br/>the missing files"]
-    C --> D{"Check<br/>will it break?"}
-    D -- "problem found" --> C
-    D -- "looks good" --> E["You download<br/>the project"]
-    D -- "GitHub repo" --> F["Pull request<br/>real build on GitHub"]
-    F -- "build failed" --> C
-    F -- "build passed" --> G["You read it<br/>and merge"]
-```
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="images/flow-night.png">
+<img src="images/flow-day.png" alt="You share a repo, folder or notebook. Seaworthy reads the code, builds the missing files and checks them, repairing what it finds. You download the project, or it opens a pull request with a real build on GitHub, which you read and merge." width="100%">
+</picture>
 
 It tries fixes a few times, not forever. Problems that are left are shown at the top of the result, and anything nobody has built or started is marked **not tested**.
 
