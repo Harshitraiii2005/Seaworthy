@@ -1,0 +1,55 @@
+test,repo,commit,type,date,files_made,file_checks_pass,type_right,start_file_right,real_warnings,false_warnings,notes
+"first 17, before the fixes",Meerasakthivel/Loan_Prediction,0ce099287d,ML,2026-12-30,25,yes,yes,yes,0,0,
+"first 17, before the fixes",mirzayasirabdullahbaig07/Diabetes-Prediction-Model,964f0cbe2d,ML,2026-12-30,25,yes,yes,yes,0,0,
+"first 17, before the fixes",vikasharma005/Stock-Price-Prediction,c650d7189e,ML,2026-12-30,25,yes,yes,yes,1,0,"Has two parts. Only the API is started, not the Streamlit page."
+"first 17, before the fixes",Felix-au/QuantX-Stock-Analysis-and-Forecast,94c3c77c06,ML,2026-12-30,25,yes,yes,yes,0,0,
+"first 17, before the fixes",Hassanmahmood4/weather-analyzer-ml,fff6fedfce,ML,2026-12-30,26,yes,yes,yes,1,0,
+"first 17, before the fixes",huzaifsayed/Linear-Regression-Model-for-House-Price-Prediction,5e08e52883,ML,2026-12-30,34,yes,yes,,2,0,
+"first 17, before the fixes",rohanrajput04/House-Price-Prediction-Analysis,48c69974d3,ML,2026-12-30,28,yes,no,,1,0,Called deep learning because requirements.txt lists tensorflow. The notebook only uses scikit-learn.
+"first 17, before the fixes",Akajiaku11/House-Price-Prediction,be8711c172,ML,2026-12-30,35,yes,yes,,2,0,"The notebook makes its own data, so the user must save it as a file first."
+"first 17, before the fixes",MYoussef885/House_Price_Prediction,d61d6a614e,ML,2026-12-30,35,yes,yes,,2,1,"False secret warning: scikit-learn page styling looked like a key. The notebook has no data file in the repo, so the user must add one."
+"first 17, before the fixes",PramuPerera/DeepOneClass,cdb6bcc163,Deep learning,2026-12-30,26,yes,no,,2,0,Called machine learning. It is a Caffe deep learning project.
+"first 17, before the fixes",himanshub1007/Alzhimers-Disease-Prediction-Using-Deep-learning,62641a1f2d,Deep learning,2026-12-30,26,yes,yes,,2,0,
+"first 17, before the fixes",Niez-Gharbi/PDF-RAG-with-Llama2-and-Gradio,cb3cb63892,RAG,2026-12-30,28,yes,yes,no,0,0,Picked src/interface.py. The author runs src/app.py.
+"first 17, before the fixes",Zlash65/rag-bot-fastapi,2308bb8a59,RAG,2026-12-30,28,yes,yes,yes,0,0,"Has two parts. Only the API is started, not the Streamlit page."
+"first 17, before the fixes",infinitelife102/MultiPDF_Chatbot,cc61a9ea59,RAG,2026-12-30,29,yes,yes,yes,1,0,Correctly warned that Ollama needs a lot of memory.
+"first 17, before the fixes",simonsanvil/openai-whatsapp-chatbot,ecd8fd84d6,LLM,2026-12-30,28,yes,yes,no,0,0,Picked a file where the FastAPI code is commented out. The author runs python -m app whatsapp.
+"first 17, before the fixes",AIAnytime/Chat-with-PDF-Chatbot,7c5b90c144,RAG,2026-12-30,28,yes,yes,yes,0,0,
+"first 17, before the fixes",Xueheng-Li/SynologyChatbotGPT,0687b61e15,LLM,2026-12-30,28,yes,yes,no,0,0,Picked basicBot.py. The author now recommends talentBot.py.
+"first 17, after the fixes",Meerasakthivel/Loan_Prediction,0ce099287d,ML,2026-12-30,25,yes,yes,yes,0,0,
+"first 17, after the fixes",mirzayasirabdullahbaig07/Diabetes-Prediction-Model,964f0cbe2d,ML,2026-12-30,25,yes,yes,yes,0,0,
+"first 17, after the fixes",vikasharma005/Stock-Price-Prediction,c650d7189e,ML,2026-12-30,25,yes,yes,yes,1,0,
+"first 17, after the fixes",Felix-au/QuantX-Stock-Analysis-and-Forecast,94c3c77c06,ML,2026-12-30,25,yes,yes,yes,0,0,
+"first 17, after the fixes",Hassanmahmood4/weather-analyzer-ml,fff6fedfce,ML,2026-12-30,26,yes,yes,yes,1,0,
+"first 17, after the fixes",huzaifsayed/Linear-Regression-Model-for-House-Price-Prediction,5e08e52883,ML,2026-12-30,34,yes,yes,,2,0,
+"first 17, after the fixes",rohanrajput04/House-Price-Prediction-Analysis,48c69974d3,ML,2026-12-30,34,yes,yes,,1,0,
+"first 17, after the fixes",Akajiaku11/House-Price-Prediction,be8711c172,ML,2026-12-30,35,yes,yes,,2,0,
+"first 17, after the fixes",MYoussef885/House_Price_Prediction,d61d6a614e,ML,2026-12-30,35,yes,yes,,2,0,
+"first 17, after the fixes",PramuPerera/DeepOneClass,cdb6bcc163,Deep learning,2026-12-30,26,yes,yes,,2,0,
+"first 17, after the fixes",himanshub1007/Alzhimers-Disease-Prediction-Using-Deep-learning,62641a1f2d,Deep learning,2026-12-30,26,yes,yes,,2,0,
+"first 17, after the fixes",Niez-Gharbi/PDF-RAG-with-Llama2-and-Gradio,cb3cb63892,RAG,2026-12-30,28,yes,yes,yes,0,0,
+"first 17, after the fixes",Zlash65/rag-bot-fastapi,2308bb8a59,RAG,2026-12-30,28,yes,yes,yes,0,0,
+"first 17, after the fixes",infinitelife102/MultiPDF_Chatbot,cc61a9ea59,RAG,2026-12-30,29,yes,yes,yes,1,0,
+"first 17, after the fixes",simonsanvil/openai-whatsapp-chatbot,ecd8fd84d6,LLM,2026-12-30,28,yes,yes,yes,0,0,
+"first 17, after the fixes",AIAnytime/Chat-with-PDF-Chatbot,7c5b90c144,RAG,2026-12-30,28,yes,yes,yes,0,0,
+"first 17, after the fixes",Xueheng-Li/SynologyChatbotGPT,0687b61e15,LLM,2026-12-30,28,yes,yes,yes,0,0,
+"20 new repos, first run",AmirhosseinHonardoust/AI-Assistant-Satisfaction-Prediction-Engine,1291944dac,ML,2026-12-30,26,no,yes,yes,0,0,"File check failed: the made pyproject.toml has no packages, so the app could not start."
+"20 new repos, first run",amanantuley/IBM-Edunet-1,65341202ed,ML,2026-12-30,25,yes,yes,yes,0,0,
+"20 new repos, first run",sandeepkaur075/AquaAlert-AI,4bb606a1e9,ML,2026-12-30,26,yes,yes,yes,0,0,
+"20 new repos, first run",tasnem-tech/care-risk-prediction-ml,fa20784c23,ML,2026-12-30,26,no,yes,yes,0,0,"File check failed: the made pyproject.toml has no packages, so the app could not start."
+"20 new repos, first run",Meena55-sree/employee-attrition-analysis-prediction,5e3a046b4f,ML,2026-12-30,25,yes,yes,yes,0,0,
+"20 new repos, first run",AbhishekRDJ/Stock-Price-Prediction-Using-Machine-Learning,aa54daba6e,ML,2026-12-30,25,yes,yes,yes,0,0,
+"20 new repos, first run",Nimnabeverly/house-price-prediction,2f3a21e520,ML,2026-12-30,34,yes,yes,,2,0,
+"20 new repos, first run",Inba-priya/House-price-prediction,404cb633af,ML,2026-12-30,28,yes,no,,2,0,"Called deep learning. The repo has two unrelated notebooks, and the smaller one uses Keras."
+"20 new repos, first run",Ezzaldeen-Esmail/K-mean-House-Price-Prediction,cd19ee3b79,ML,2026-12-30,34,yes,yes,,2,0,
+"20 new repos, first run",denisvalan18-beep/project_1-House-Price-Prediction,6f4e0f53ad,ML,2026-12-30,35,yes,yes,,2,0,
+"20 new repos, first run",vitorccmanso/Rag-ChatBot,78a0a955fc,RAG,2026-12-30,28,yes,yes,yes,0,1,False secret warning: a made-up sample key in the README.
+"20 new repos, first run",tschechlovdev/rag_chatbot,89ca4fbac7,RAG,2026-12-30,29,no,yes,yes,1,0,File check failed: the made README keeps the author's line that downloads a script and runs it at once.
+"20 new repos, first run",YoussefMoHlemyAlpha/ChatBot-with-Multiple-PDFs-RAG-Application-,ee2a292c6e,RAG,2026-12-30,28,yes,yes,yes,0,0,
+"20 new repos, first run",Chaudhary-Momna/RAG-PDF-Chatbot,afcb37d337,RAG,2026-12-30,28,yes,yes,yes,0,0,
+"20 new repos, first run",bhavesh907/Crop-Classification,1ab05ee190,Deep learning,2026-12-30,27,yes,yes,,1,0,
+"20 new repos, first run",skrisliu/Remote-Sensing-Image-Classification,4198710cfc,Deep learning,2026-12-30,26,yes,yes,,2,0,
+"20 new repos, first run",matthew-sochor-zz/transfer,c1931a1645,Deep learning,2026-12-30,25,yes,yes,no,1,0,"Picked transfer/server.py, which only defines the server. The README uses the installed command ""transfer --prediction-rest-api""."
+"20 new repos, first run",peterw/JarvisBase,93962bf2ae,RAG,2026-12-30,28,yes,yes,yes,0,0,
+"20 new repos, first run",vitalio-sh/chatgpt-3.5-turbo,8400c4ed80,LLM,2026-12-30,28,no,yes,,1,0,"File check failed: the setup starts serve.py, but that file was not made. The project is a chat in the terminal."
+"20 new repos, first run",avrabyt/MemoryBot,09c209869b,LLM,2026-12-30,28,yes,yes,yes,0,0,

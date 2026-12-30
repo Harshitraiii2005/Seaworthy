@@ -17,7 +17,7 @@
 ![Price](https://img.shields.io/badge/price-free%2C_with_limits-92d6c2)
 ![Source](https://img.shields.io/badge/source_code-private-48656a)
 
-[Tour](#a-quick-tour) · [Try it](#try-it-in-3-steps) · [What you get](#what-you-get) · [How it works](#how-it-works) · [Safety](#is-my-code-safe) · [Quiz](#test-yourself) · [Questions](#questions) · [Contact](#contact)
+[Tour](#a-quick-tour) · [Try it](#try-it-in-3-steps) · [What you get](#what-you-get) · [Benchmark](#benchmark) · [How it works](#how-it-works) · [Safety](#is-my-code-safe) · [Quiz](#test-yourself) · [Questions](#questions) · [Contact](#contact)
 
 </div>
 
@@ -96,6 +96,38 @@ Every step has the exact command for Mac, Linux or Windows, says what you should
 </picture>
 
 </details>
+
+## Benchmark
+
+Small, and honest. Failures stay in.
+
+Seaworthy first makes a standard setup with fixed rules. After that, AI reads the code and improves it. This test covers **only the first part, with the AI off**. The repos are public projects by other people.
+
+| What we checked | 20 new repos, first run | First 17 repos, before the fixes | First 17 repos, after the fixes |
+| --- | --- | --- | --- |
+| Right kind of project found | **19 of 20** | 15 of 17 | 17 of 17 |
+| Right start file found, for repos with an app | **12 of 13** | 8 of 11 | 11 of 11 |
+| Warnings that were real | **14 of 15** | 14 of 15 | 14 of 14 |
+| Made files pass our file checks | **16 of 20** | 17 of 17 | 17 of 17 |
+
+**The 20 new repos are the honest score.** We used the first 17 to improve the rules, so a perfect score there proves little. For the new ones, we wrote down the right answers first and then ran Seaworthy once.
+
+<details>
+<summary><b>What went wrong on the new repos</b></summary>
+<br>
+
+- **Project type, 1 wrong.** A repo with two unrelated notebooks was called deep learning because of the smaller one.
+- **Start file, 1 wrong.** It chose a file that only defines the server, and never starts it.
+- **False warning, 1.** A made-up sample key in a README looked like a real one.
+- **File checks, 4 failed.** Two setups had an empty package list, one pointed to a start file that was not there, and one kept a risky install command from the author's README.
+
+We have changed the rules for the first three. The four file check problems are not fixed yet.
+
+</details>
+
+This does **not** show that the projects run. We only read the code of these repos. We did not install or start it.
+
+**[Every result](benchmarks/setup-results.csv)** · **[How we test](benchmarks/how-we-tested.md)**
 
 ## How it works
 
@@ -189,7 +221,7 @@ Seaworthy is free, with limits on how much you can build. The servers you create
 <summary><b>How well does it work? Show me numbers.</b></summary>
 <br>
 
-**Repos tested so far: 0.** We have not run the benchmark yet, so there are no numbers to show. When we do, every result will be in [results.csv](benchmarks/results.csv), and failures will stay in it. [How we test](benchmarks/how-we-tested.md) explains the rules.
+With the AI off, on 20 repos it had never seen, it found the right kind of project in 19 of 20 and the right start file in 12 of 13. Four of the 20 setups failed our file checks. We have not yet tested whether finished projects install and run. See the [benchmark](#benchmark).
 
 </details>
 <details>
